@@ -1,0 +1,22 @@
+{
+    "version": "1.0.3",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/flockyn/devtrack/releases/download/v1.0.3/devtrack_windows_amd64.zip",
+            "bin": [
+                "devtrack.exe"
+            ],
+            "hash": "07c6d72daae13b20b7ace0cfab81468cc8f2a5746577e236ef91a2d4caea50cb"
+        },
+        "arm64": {
+            "url": "https://github.com/flockyn/devtrack/releases/download/v1.0.3/devtrack_windows_arm64.zip",
+            "bin": [
+                "devtrack.exe"
+            ],
+            "hash": "3b36e2ada19807ceb93fb88fd760884fecc41a034715f8870c87ce84ccc82aab"
+        }
+    },
+    "homepage": "https://github.com/flockyn/devtrack",
+    "license": "MIT",
+    "description": "Turns your Git activity into a written work log."
+}
