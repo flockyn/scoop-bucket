@@ -1,19 +1,19 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/flockyn/devtrack/releases/download/v1.1.0/devtrack_windows_amd64.zip",
+            "url": "https://github.com/flockyn/devtrack/releases/download/v1.2.0/devtrack_windows_amd64.zip",
             "bin": [
                 "devtrack.exe"
             ],
-            "hash": "e77dcaa1288d6356e882e4b6b457648c07a2eaad84a4b9c628ccd1d3bbff5883"
+            "hash": "9b577962a6b997b36866a7d2b5d75d574d2a3d230bcd15f82e9706bc0f73f371"
         },
         "arm64": {
-            "url": "https://github.com/flockyn/devtrack/releases/download/v1.1.0/devtrack_windows_arm64.zip",
+            "url": "https://github.com/flockyn/devtrack/releases/download/v1.2.0/devtrack_windows_arm64.zip",
             "bin": [
                 "devtrack.exe"
             ],
-            "hash": "5fe3829aafff477915af6dbdb2c3dba110a76d25f6ba23ec8c56a30ae5846725"
+            "hash": "52e6dc7e79116cb2a6a46ddd75aac7a93be0610ff7d32150c0afc88179d198dd"
         }
     },
     "homepage": "https://github.com/flockyn/devtrack",
